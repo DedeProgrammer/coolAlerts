@@ -53,7 +53,4 @@ Or:
 
 ### Notes
 
-A more detailed explanation for using the full library (ESM/Modules) will be added during 2026.
-
-
 More extensions will be added in the near future!
